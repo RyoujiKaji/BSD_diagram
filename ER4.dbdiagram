@@ -1,0 +1,1055 @@
+{
+  "version": "3.0.0",
+  "darkMode": true,
+  "gridEnabling": false,
+  "currentViewName": null,
+  "defaultView": {
+    "detailLevel": "All",
+    "relationshipMode": "All",
+    "tablePositions": [
+      {
+        "name": "библиотека",
+        "schemaName": "public",
+        "x": -51.64371607530694,
+        "y": 52.13925985295214
+      },
+      {
+        "name": "каталог",
+        "schemaName": "public",
+        "x": 700.8112448730649,
+        "y": 509.4389393754398
+      },
+      {
+        "name": "издание",
+        "schemaName": "public",
+        "x": 12,
+        "y": 432
+      },
+      {
+        "name": "запись_каталога",
+        "schemaName": "public",
+        "x": 1595.54677734375,
+        "y": 235
+      },
+      {
+        "name": "читатель",
+        "schemaName": "public",
+        "x": 12,
+        "y": 1022
+      },
+      {
+        "name": "студент",
+        "schemaName": "public",
+        "x": 759.942578125,
+        "y": 639
+      },
+      {
+        "name": "школьник",
+        "schemaName": "public",
+        "x": 4.75,
+        "y": 1462.7099114594293
+      },
+      {
+        "name": "пенсионер",
+        "schemaName": "public",
+        "x": -27.73626832043962,
+        "y": 1612.8408555065373
+      },
+      {
+        "name": "библиотекарь",
+        "schemaName": "public",
+        "x": 759.942578125,
+        "y": 194
+      },
+      {
+        "name": "поставщик",
+        "schemaName": "public",
+        "x": 681.3341620024535,
+        "y": 913.4273921436616
+      },
+      {
+        "name": "заявка_на_закупку",
+        "schemaName": "public",
+        "x": 759.942578125,
+        "y": 1193
+      },
+      {
+        "name": "позиция_заявки_на_закупку",
+        "schemaName": "public",
+        "x": 1595.54677734375,
+        "y": 409
+      },
+      {
+        "name": "акт_поступления",
+        "schemaName": "public",
+        "x": 1595.54677734375,
+        "y": 615
+      },
+      {
+        "name": "позиция_акта_поступления",
+        "schemaName": "public",
+        "x": 1441.7203772384519,
+        "y": -386.6528298246378
+      },
+      {
+        "name": "акт_списания",
+        "schemaName": "public",
+        "x": -494.7008695108103,
+        "y": 1506.4700609908518
+      },
+      {
+        "name": "экземпляр",
+        "schemaName": "public",
+        "x": -535.6892819038512,
+        "y": 269.73799080133176
+      },
+      {
+        "name": "позиция_акта_списания",
+        "schemaName": "public",
+        "x": -495.78771467715853,
+        "y": 1691.8331600048368
+      },
+      {
+        "name": "запрос_читателя",
+        "schemaName": "public",
+        "x": 759.942578125,
+        "y": 1570
+      },
+      {
+        "name": "позиция_запроса_читателя",
+        "schemaName": "public",
+        "x": 1595.54677734375,
+        "y": 843
+      },
+      {
+        "name": "формуляр_выдачи",
+        "schemaName": "public",
+        "x": 815.046470054011,
+        "y": -196.3887524117797
+      },
+      {
+        "name": "повреждение",
+        "schemaName": "public",
+        "x": -579.9690426429589,
+        "y": 701.2194287103221
+      },
+      {
+        "name": "штраф",
+        "schemaName": "public",
+        "x": -563.5558499795603,
+        "y": 1169.1188788946836
+      },
+      {
+        "name": "тариф_штрафа",
+        "schemaName": "public",
+        "x": -530.5605046922747,
+        "y": -457.21591752798423
+      },
+      {
+        "name": "тариф_выдачи",
+        "schemaName": "public",
+        "x": -525.0475857961733,
+        "y": -314.10521749358907
+      },
+      {
+        "name": "формуляр_возврата",
+        "schemaName": "public",
+        "x": 156.23965672552208,
+        "y": -486.36252115252773
+      }
+    ],
+    "tableGroupCollapseStates": [],
+    "stickyNoteLayouts": [],
+    "referencePaths": [
+      {
+        "firstFieldNames": [
+          "ид_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_библиотеки"
+        ],
+        "secondTableName": "каталог",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_каталога"
+        ],
+        "firstTableName": "каталог",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_каталога"
+        ],
+        "secondTableName": "запись_каталога",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_издания"
+        ],
+        "secondTableName": "запись_каталога",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 1181.3875259898286,
+            "y": 480
+          },
+          {
+            "x": 1181.3875259898286,
+            "y": 347
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "firstTableName": "читатель",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "secondTableName": "студент",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "firstTableName": "читатель",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "secondTableName": "школьник",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "firstTableName": "читатель",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "secondTableName": "пенсионер",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_библиотеки"
+        ],
+        "secondTableName": "библиотекарь",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_библиотеки"
+        ],
+        "secondTableName": "заявка_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_поставщика"
+        ],
+        "firstTableName": "поставщик",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_поставщика"
+        ],
+        "secondTableName": "заявка_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 1218.8764708140832,
+            "y": 961.4273921436616
+          },
+          {
+            "x": 1218.8764708140832,
+            "y": 1337
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "ид_заявки"
+        ],
+        "firstTableName": "заявка_на_закупку",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_заявки"
+        ],
+        "secondTableName": "позиция_заявки_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_издания"
+        ],
+        "secondTableName": "позиция_заявки_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_заявки"
+        ],
+        "firstTableName": "заявка_на_закупку",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_заявки"
+        ],
+        "secondTableName": "акт_поступления",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_акта_поступления"
+        ],
+        "firstTableName": "акт_поступления",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_акта_поступления"
+        ],
+        "secondTableName": "позиция_акта_поступления",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_позиции_заявки"
+        ],
+        "firstTableName": "позиция_заявки_на_закупку",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_позиции_заявки"
+        ],
+        "secondTableName": "позиция_акта_поступления",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_записи"
+        ],
+        "firstTableName": "запись_каталога",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_записи_каталога"
+        ],
+        "secondTableName": "экземпляр",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_позиции_поступления"
+        ],
+        "firstTableName": "позиция_акта_поступления",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_позиции_поступления"
+        ],
+        "secondTableName": "экземпляр",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "номер_акта_списания"
+        ],
+        "firstTableName": "акт_списания",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_акта_списания"
+        ],
+        "secondTableName": "позиция_акта_списания",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "firstEndpointSide": "left",
+        "secondEndpointSide": "left",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер"
+        ],
+        "secondTableName": "позиция_акта_списания",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "firstTableName": "читатель",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "secondTableName": "запрос_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_предпочтительной_библиотеки"
+        ],
+        "secondTableName": "запрос_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_запроса"
+        ],
+        "firstTableName": "запрос_читателя",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_запроса"
+        ],
+        "secondTableName": "позиция_запроса_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_издания"
+        ],
+        "secondTableName": "позиция_запроса_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 388.53264557763066,
+            "y": 317.73799080133176
+          },
+          {
+            "x": 388.53264557763066,
+            "y": -116.3887524117797
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "firstTableName": "читатель",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 636.4981362623514,
+            "y": 1070
+          },
+          {
+            "x": 636.4981362623514,
+            "y": -52.388752411779706
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "firstTableName": "читатель",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_читательского_билета"
+        ],
+        "secondTableName": "штраф",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "номер_повреждения"
+        ],
+        "firstTableName": "повреждение",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_повреждения"
+        ],
+        "secondTableName": "штраф",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_библиотеки_выдачи"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_библиотеки_возврата"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "secondEndpointSide": "left",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "номер_формуляра"
+        ],
+        "firstTableName": "формуляр_выдачи",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_формуляра"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "паспортные_данные"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "библиотекарь"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 578.1185375801917,
+            "y": 242
+          },
+          {
+            "x": 578.1185375801917,
+            "y": -310.36252115252773
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "паспортные_данные"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "библиотекарь"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "номер_формуляра"
+        ],
+        "firstTableName": "формуляр_выдачи",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "номер_формуляра_выдачи"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "0..1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотеки"
+        ],
+        "secondTableName": "каталог",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_каталога"
+        ],
+        "firstTableName": "каталог",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_каталога"
+        ],
+        "secondTableName": "запись_каталога",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_издания"
+        ],
+        "secondTableName": "запись_каталога",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотеки"
+        ],
+        "secondTableName": "библиотекарь",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотеки"
+        ],
+        "secondTableName": "заявка_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_поставщика"
+        ],
+        "firstTableName": "поставщик",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_поставщика"
+        ],
+        "secondTableName": "заявка_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_заявки"
+        ],
+        "firstTableName": "заявка_на_закупку",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_заявки"
+        ],
+        "secondTableName": "позиция_заявки_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_издания"
+        ],
+        "secondTableName": "позиция_заявки_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_заявки"
+        ],
+        "firstTableName": "заявка_на_закупку",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_заявки"
+        ],
+        "secondTableName": "акт_поступления",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_акта_поступления"
+        ],
+        "firstTableName": "акт_поступления",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_акта_поступления"
+        ],
+        "secondTableName": "позиция_акта_поступления",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_позиции_заявки"
+        ],
+        "firstTableName": "позиция_заявки_на_закупку",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_позиции_заявки"
+        ],
+        "secondTableName": "позиция_акта_поступления",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_записи"
+        ],
+        "firstTableName": "запись_каталога",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_записи_каталога"
+        ],
+        "secondTableName": "экземпляр",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_позиции_поступления"
+        ],
+        "firstTableName": "позиция_акта_поступления",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_позиции_поступления"
+        ],
+        "secondTableName": "экземпляр",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_предпочтительной_библиотеки"
+        ],
+        "secondTableName": "запрос_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_запроса"
+        ],
+        "firstTableName": "запрос_читателя",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_запроса"
+        ],
+        "secondTableName": "позиция_запроса_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_издания"
+        ],
+        "secondTableName": "позиция_запроса_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотеки_выдачи"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотеки_возврата"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "библиотекарь"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "библиотекарь"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_формуляра"
+        ],
+        "firstTableName": "формуляр_выдачи",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_формуляра_выдачи"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "0..1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_формуляра"
+        ],
+        "firstTableName": "формуляр_выдачи",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_формуляра"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_повреждения"
+        ],
+        "firstTableName": "повреждение",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_повреждения"
+        ],
+        "secondTableName": "штраф",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      }
+    ]
+  },
+  "views": {}
+}
