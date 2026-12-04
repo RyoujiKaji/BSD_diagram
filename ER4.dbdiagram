@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
+  "version": "4.0.0",
   "darkMode": true,
   "gridEnabling": false,
   "currentViewName": null,
@@ -156,6 +156,18 @@
         "schemaName": "public",
         "x": 156.23965672552208,
         "y": -486.36252115252773
+      },
+      {
+        "name": "автор",
+        "schemaName": "public",
+        "x": -579.9690426429589,
+        "y": 1876
+      },
+      {
+        "name": "автор_издания",
+        "schemaName": "public",
+        "x": -273.2839840492089,
+        "y": 1876
       }
     ],
     "tableGroupCollapseStates": [],
@@ -1061,7 +1073,7 @@
         ],
         "secondTableName": "запись_каталога",
         "secondSchemaName": "public",
-        "secondRelation": "0..*",
+        "secondRelation": "*",
         "checkPoints": []
       },
       {
@@ -1708,8 +1720,101 @@
         "secondSchemaName": "public",
         "secondRelation": "*",
         "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "регистрационный_номер_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_издания"
+        ],
+        "secondTableName": "автор_издания",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ид_автора"
+        ],
+        "firstTableName": "автор",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ид_автора"
+        ],
+        "secondTableName": "автор_издания",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "номер_запроса"
+        ],
+        "firstTableName": "запрос_читателя",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_запроса"
+        ],
+        "secondTableName": "позиция_запроса_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "регистрационный_номер_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_издания"
+        ],
+        "secondTableName": "позиция_запроса_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "регистрационный_номер_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_издания"
+        ],
+        "secondTableName": "запись_каталога",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "регистрационный_номер_издания"
+        ],
+        "firstTableName": "издание",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_издания"
+        ],
+        "secondTableName": "позиция_заявки_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
       }
-    ]
+    ],
+    "elementPositions": [],
+    "groupCollapseStates": [],
+    "linkPaths": []
   },
   "views": {}
 }
