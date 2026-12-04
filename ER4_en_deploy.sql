@@ -332,96 +332,96 @@ COMMENT ON TABLE "fine_tariff" IS 'Применяется программно �
 
 COMMENT ON TABLE "issue_tariff" IS 'Применяется программно по категории читателя';
 
-ALTER TABLE "reader" ADD FOREIGN KEY ("status_id") REFERENCES "reader_status" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "reader" ADD FOREIGN KEY ("status_id") REFERENCES "reader_status" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "reader" ADD FOREIGN KEY ("category_id") REFERENCES "reader_category" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "reader" ADD FOREIGN KEY ("category_id") REFERENCES "reader_category" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "student" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "student" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "school_student" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "school_student" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "pensioner" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "pensioner" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "publication" ADD FOREIGN KEY ("genre_id") REFERENCES "publication_genre" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "publication" ADD FOREIGN KEY ("genre_id") REFERENCES "publication_genre" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "publication" ADD FOREIGN KEY ("type_id") REFERENCES "publication_type" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "publication" ADD FOREIGN KEY ("type_id") REFERENCES "publication_type" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "author_publication" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "author_publication" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "author_publication" ADD FOREIGN KEY ("author_id") REFERENCES "author" ("id_author") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "author_publication" ADD FOREIGN KEY ("author_id") REFERENCES "author" ("id_author") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "reader_request" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "reader_request" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "reader_request" ADD FOREIGN KEY ("preferred_library_id") REFERENCES "library" ("id_library") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "reader_request" ADD FOREIGN KEY ("preferred_library_id") REFERENCES "library" ("id_library") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "reader_request" ADD FOREIGN KEY ("status_id") REFERENCES "reader_request_status" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "reader_request" ADD FOREIGN KEY ("status_id") REFERENCES "reader_request_status" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "reader_request_position" ADD FOREIGN KEY ("request_id") REFERENCES "reader_request" ("request_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "reader_request_position" ADD FOREIGN KEY ("request_id") REFERENCES "reader_request" ("request_number") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "reader_request_position" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "reader_request_position" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "reader_request_position" ADD FOREIGN KEY ("status_id") REFERENCES "reader_request_status" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "reader_request_position" ADD FOREIGN KEY ("status_id") REFERENCES "reader_request_status" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "copy" ADD FOREIGN KEY ("catalog_record_id") REFERENCES "catalog_record" ("id_record") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "copy" ADD FOREIGN KEY ("catalog_record_id") REFERENCES "catalog_record" ("id_record") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "copy" ADD FOREIGN KEY ("condition_id") REFERENCES "copy_condition" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "copy" ADD FOREIGN KEY ("condition_id") REFERENCES "copy_condition" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "copy" ADD FOREIGN KEY ("receipt_act_number", "position_number") REFERENCES "receipt_act_position" ("act_number", "position_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "copy" ADD FOREIGN KEY ("receipt_act_number", "position_number") REFERENCES "receipt_act_position" ("act_number", "position_number") ON DELETE SET NULL DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "catalog_record" ADD FOREIGN KEY ("library_id") REFERENCES "library" ("id_library") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "catalog_record" ADD FOREIGN KEY ("library_id") REFERENCES "library" ("id_library") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "catalog_record" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "catalog_record" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "librarian" ADD FOREIGN KEY ("library_id") REFERENCES "library" ("id_library") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "librarian" ADD FOREIGN KEY ("library_id") REFERENCES "library" ("id_library") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "purchase_request" ADD FOREIGN KEY ("library_id") REFERENCES "library" ("id_library") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "purchase_request" ADD FOREIGN KEY ("library_id") REFERENCES "library" ("id_library") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "purchase_request" ADD FOREIGN KEY ("supplier_code") REFERENCES "supplier" ("supplier_code") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "purchase_request" ADD FOREIGN KEY ("supplier_code") REFERENCES "supplier" ("supplier_code") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "purchase_request" ADD FOREIGN KEY ("status_id") REFERENCES "purchase_request_status" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "purchase_request" ADD FOREIGN KEY ("status_id") REFERENCES "purchase_request_status" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "purchase_request_position" ADD FOREIGN KEY ("request_number") REFERENCES "purchase_request" ("request_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "purchase_request_position" ADD FOREIGN KEY ("request_number") REFERENCES "purchase_request" ("request_number") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "purchase_request_position" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "purchase_request_position" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "receipt_act" ADD FOREIGN KEY ("request_number") REFERENCES "purchase_request" ("request_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "receipt_act" ADD FOREIGN KEY ("request_number") REFERENCES "purchase_request" ("request_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "receipt_act_position" ADD FOREIGN KEY ("act_number") REFERENCES "receipt_act" ("act_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "receipt_act_position" ADD FOREIGN KEY ("act_number") REFERENCES "receipt_act" ("act_number") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "receipt_act_position" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "receipt_act_position" ADD FOREIGN KEY ("publication_registration_number") REFERENCES "publication" ("registration_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "writeoff_act_position" ADD FOREIGN KEY ("inventory_number") REFERENCES "copy" ("inventory_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "writeoff_act_position" ADD FOREIGN KEY ("inventory_number") REFERENCES "copy" ("inventory_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "writeoff_act_position" ADD FOREIGN KEY ("act_number") REFERENCES "writeoff_act" ("act_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "writeoff_act_position" ADD FOREIGN KEY ("act_number") REFERENCES "writeoff_act" ("act_number") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "issue_form" ADD FOREIGN KEY ("copy_inventory_number") REFERENCES "copy" ("inventory_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "issue_form" ADD FOREIGN KEY ("copy_inventory_number") REFERENCES "copy" ("inventory_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "issue_form" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "issue_form" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "issue_form" ADD FOREIGN KEY ("issue_library_id") REFERENCES "library" ("id_library") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "issue_form" ADD FOREIGN KEY ("issue_library_id") REFERENCES "library" ("id_library") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "issue_form" ADD FOREIGN KEY ("status_id") REFERENCES "issue_form_status" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "issue_form" ADD FOREIGN KEY ("status_id") REFERENCES "issue_form_status" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "issue_form" ADD FOREIGN KEY ("librarian_id") REFERENCES "librarian" ("id_librarian") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "issue_form" ADD FOREIGN KEY ("librarian_id") REFERENCES "librarian" ("id_librarian") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "return_form" ADD FOREIGN KEY ("issue_form_id") REFERENCES "issue_form" ("form_id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "return_form" ADD FOREIGN KEY ("issue_form_id") REFERENCES "issue_form" ("form_id") ON DELETE CASCADE DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "return_form" ADD FOREIGN KEY ("return_library_id") REFERENCES "library" ("id_library") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "return_form" ADD FOREIGN KEY ("return_library_id") REFERENCES "library" ("id_library") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "return_form" ADD FOREIGN KEY ("librarian_id") REFERENCES "librarian" ("id_librarian") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "return_form" ADD FOREIGN KEY ("librarian_id") REFERENCES "librarian" ("id_librarian") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "damage" ADD FOREIGN KEY ("form_id") REFERENCES "issue_form" ("form_id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "damage" ADD FOREIGN KEY ("form_id") REFERENCES "issue_form" ("form_id") ON DELETE SET NULL DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "damage" ADD FOREIGN KEY ("copy_inventory_number") REFERENCES "copy" ("inventory_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "damage" ADD FOREIGN KEY ("copy_inventory_number") REFERENCES "copy" ("inventory_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "damage" ADD FOREIGN KEY ("damage_type_id") REFERENCES "damage_type" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "damage" ADD FOREIGN KEY ("damage_type_id") REFERENCES "damage_type" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "fine" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "fine" ADD FOREIGN KEY ("ticket_number") REFERENCES "reader" ("ticket_number") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "fine" ADD FOREIGN KEY ("damage_id") REFERENCES "damage" ("damage_id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "fine" ADD FOREIGN KEY ("damage_id") REFERENCES "damage" ("damage_id") ON DELETE SET NULL DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "fine" ADD FOREIGN KEY ("payment_status_id") REFERENCES "payment_status" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "fine" ADD FOREIGN KEY ("payment_status_id") REFERENCES "payment_status" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "fine_tariff" ADD FOREIGN KEY ("damage_type_id") REFERENCES "damage_type" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "fine_tariff" ADD FOREIGN KEY ("damage_type_id") REFERENCES "damage_type" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "issue_tariff" ADD FOREIGN KEY ("category_id") REFERENCES "reader_category" ("id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "issue_tariff" ADD FOREIGN KEY ("category_id") REFERENCES "reader_category" ("id") ON DELETE RESTRICT DEFERRABLE INITIALLY IMMEDIATE;
