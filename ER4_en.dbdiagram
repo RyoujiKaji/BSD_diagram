@@ -1,0 +1,1120 @@
+{
+  "version": "4.0.0",
+  "darkMode": false,
+  "gridEnabling": false,
+  "currentViewName": null,
+  "defaultView": {
+    "detailLevel": "All",
+    "relationshipMode": "All",
+    "tablePositions": [
+      {
+        "name": "library",
+        "schemaName": "public",
+        "x": -295.54073681045134,
+        "y": -54.73983430380309
+      },
+      {
+        "name": "publication",
+        "schemaName": "public",
+        "x": 1284.4635764902039,
+        "y": -945.6884705455083
+      },
+      {
+        "name": "catalog_record",
+        "schemaName": "public",
+        "x": 804.13519471632,
+        "y": -1009.6554706792899
+      },
+      {
+        "name": "reader",
+        "schemaName": "public",
+        "x": -1081.0759354205989,
+        "y": -194.83617687707297
+      },
+      {
+        "name": "student",
+        "schemaName": "public",
+        "x": -1706.960563971298,
+        "y": -186.8373111761745
+      },
+      {
+        "name": "school_student",
+        "schemaName": "public",
+        "x": -1667.282146002548,
+        "y": 23.269584875839428
+      },
+      {
+        "name": "pensioner",
+        "schemaName": "public",
+        "x": -1766.292106940048,
+        "y": 164.0978262249268
+      },
+      {
+        "name": "librarian",
+        "schemaName": "public",
+        "x": -268.5212528999599,
+        "y": -392.73607098020034
+      },
+      {
+        "name": "supplier",
+        "schemaName": "public",
+        "x": 861.310082312864,
+        "y": 59.29508450304354
+      },
+      {
+        "name": "purchase_request",
+        "schemaName": "public",
+        "x": 420.8702017702974,
+        "y": -86.7398343038031
+      },
+      {
+        "name": "purchase_request_position",
+        "schemaName": "public",
+        "x": 832.6859234720469,
+        "y": -86.7398343038031
+      },
+      {
+        "name": "receipt_act",
+        "schemaName": "public",
+        "x": 879.7708844095469,
+        "y": -367.86171299065705
+      },
+      {
+        "name": "receipt_act_position",
+        "schemaName": "public",
+        "x": 432.8416578202822,
+        "y": -634.3840567112302
+      },
+      {
+        "name": "writeoff_act",
+        "schemaName": "public",
+        "x": -251.67819484071094,
+        "y": -1075.8432928866594
+      },
+      {
+        "name": "copy",
+        "schemaName": "public",
+        "x": -241.4067250854173,
+        "y": -730.3840567112302
+      },
+      {
+        "name": "writeoff_act_position",
+        "schemaName": "public",
+        "x": -269.93326461870987,
+        "y": -931.5921041429444
+      },
+      {
+        "name": "reader_request",
+        "schemaName": "public",
+        "x": -268.5212528999599,
+        "y": 230.6833382877661
+      },
+      {
+        "name": "reader_request_position",
+        "schemaName": "public",
+        "x": 435.8649283327974,
+        "y": 230.6833382877661
+      },
+      {
+        "name": "issue_form",
+        "schemaName": "public",
+        "x": -1274.5477211762895,
+        "y": -616.5949326897256
+      },
+      {
+        "name": "damage",
+        "schemaName": "public",
+        "x": -519.6689405519548,
+        "y": -1313.9742444916262
+      },
+      {
+        "name": "fine",
+        "schemaName": "public",
+        "x": -1212.1464516450396,
+        "y": -1377.9742444916262
+      },
+      {
+        "name": "fine_tariff",
+        "schemaName": "public",
+        "x": -760.4183886910503,
+        "y": -1067.3742040756802
+      },
+      {
+        "name": "issue_tariff",
+        "schemaName": "public",
+        "x": -716.8989109128082,
+        "y": 261.2382264256895
+      },
+      {
+        "name": "return_form",
+        "schemaName": "public",
+        "x": -758.8965814626079,
+        "y": -921.5377075571188
+      },
+      {
+        "name": "author",
+        "schemaName": "public",
+        "x": 1432.8336924750192,
+        "y": -104.61712579454712
+      },
+      {
+        "name": "author_publication",
+        "schemaName": "public",
+        "x": 1304.0483601216604,
+        "y": -218.71639374850872
+      },
+      {
+        "name": "reader_status",
+        "schemaName": "public",
+        "x": -719.9268966476126,
+        "y": 43.45160564767406
+      },
+      {
+        "name": "reader_category",
+        "schemaName": "public",
+        "x": -716.8989109128082,
+        "y": 157.26453896785864
+      },
+      {
+        "name": "reader_request_status",
+        "schemaName": "public",
+        "x": 109.23323924158817,
+        "y": 358.7473457974611
+      },
+      {
+        "name": "copy_condition",
+        "schemaName": "public",
+        "x": 125.34693650156277,
+        "y": -602.1091861064718
+      },
+      {
+        "name": "issue_form_status",
+        "schemaName": "public",
+        "x": -726.5861019608633,
+        "y": -450.2260884551358
+      },
+      {
+        "name": "publication_genre",
+        "schemaName": "public",
+        "x": 1396.560759472422,
+        "y": -335.86171299065705
+      },
+      {
+        "name": "purchase_request_status",
+        "schemaName": "public",
+        "x": 90.73901082066396,
+        "y": 105.54929446459363
+      },
+      {
+        "name": "payment_status",
+        "schemaName": "public",
+        "x": -1212.1464516450396,
+        "y": -1088.3477317986737
+      },
+      {
+        "name": "publication_type",
+        "schemaName": "public",
+        "x": 1403.060759472422,
+        "y": -448.06465927280334
+      },
+      {
+        "name": "damage_type",
+        "schemaName": "public",
+        "x": -829.5971196207889,
+        "y": -1217.9742444916262
+      }
+    ],
+    "tableGroupCollapseStates": [],
+    "stickyNoteLayouts": [],
+    "referencePaths": [
+      {
+        "firstFieldNames": [
+          "ticket_number"
+        ],
+        "firstTableName": "reader",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ticket_number"
+        ],
+        "secondTableName": "student",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "ticket_number"
+        ],
+        "firstTableName": "reader",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ticket_number"
+        ],
+        "secondTableName": "school_student",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": [
+          {
+            "x": -1230.0463573039497,
+            "y": -138.83617687707297
+          },
+          {
+            "x": -1230.0463573039497,
+            "y": 77.4955729398423
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "ticket_number"
+        ],
+        "firstTableName": "reader",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ticket_number"
+        ],
+        "secondTableName": "pensioner",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": [
+          {
+            "x": -1229.731798632352,
+            "y": -138.83617687707297
+          },
+          {
+            "x": -1229.731798632352,
+            "y": 212.09782622492682
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "act_number"
+        ],
+        "firstTableName": "writeoff_act",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "act_number"
+        ],
+        "secondTableName": "writeoff_act_position",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "inventory_number"
+        ],
+        "firstTableName": "copy",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "inventory_number"
+        ],
+        "secondTableName": "writeoff_act_position",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "firstEndpointSide": "left",
+        "secondEndpointSide": "left",
+        "checkPoints": [
+          {
+            "x": -313.5153187260686,
+            "y": -672.9087470993239
+          },
+          {
+            "x": -313.5153187260686,
+            "y": -883.5921041429444
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "ticket_number"
+        ],
+        "firstTableName": "reader",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ticket_number"
+        ],
+        "secondTableName": "reader_request",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": -408.46673584201983,
+            "y": -148.36375278212583
+          },
+          {
+            "x": -408.46673584201983,
+            "y": 310.6833382877661
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "ticket_number"
+        ],
+        "firstTableName": "reader",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "ticket_number"
+        ],
+        "secondTableName": "issue_form",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "firstEndpointSide": "left",
+        "secondEndpointSide": "left",
+        "checkPoints": [
+          {
+            "x": -1348.4908295039659,
+            "y": -138.83617687707294
+          },
+          {
+            "x": -1348.4908295039659,
+            "y": -504.5949326897256
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "ticket_number"
+        ],
+        "firstTableName": "reader",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "ticket_number"
+        ],
+        "secondTableName": "fine",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "firstEndpointSide": "left",
+        "secondEndpointSide": "left",
+        "checkPoints": [
+          {
+            "x": -1313.8789389106114,
+            "y": -154.83617687707306
+          },
+          {
+            "x": -1313.8789389106114,
+            "y": -1297.9742444916262
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id_library"
+        ],
+        "firstTableName": "library",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "library_id"
+        ],
+        "secondTableName": "librarian",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 78.88744732414813,
+            "y": -6.739834303803093
+          },
+          {
+            "x": 78.88744732414813,
+            "y": -109.94105709271105
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id_library"
+        ],
+        "firstTableName": "library",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "library_id"
+        ],
+        "secondTableName": "purchase_request",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_record"
+        ],
+        "firstTableName": "catalog_record",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "catalog_record_id"
+        ],
+        "secondTableName": "copy",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 356.2819631850974,
+            "y": -961.6554706792898
+          },
+          {
+            "x": 356.2819631850974,
+            "y": -650.3840567112302
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id_library"
+        ],
+        "firstTableName": "library",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "preferred_library_id"
+        ],
+        "secondTableName": "reader_request",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "firstEndpointSide": "left",
+        "secondEndpointSide": "left",
+        "checkPoints": [
+          {
+            "x": -315.54073681045134,
+            "y": 374.6833382877661
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id_library"
+        ],
+        "firstTableName": "library",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "issue_library_id"
+        ],
+        "secondTableName": "issue_form",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": -315.54073681045134,
+            "y": -462.59615561251564
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id_library"
+        ],
+        "firstTableName": "library",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "return_library_id"
+        ],
+        "secondTableName": "return_form",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": -359.15791780095384,
+            "y": -6.73983430380315
+          },
+          {
+            "x": -359.15791780095384,
+            "y": -809.5377075571188
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "form_id"
+        ],
+        "firstTableName": "issue_form",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "issue_form_id"
+        ],
+        "secondTableName": "return_form",
+        "secondSchemaName": "public",
+        "secondRelation": "0..1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "form_id"
+        ],
+        "firstTableName": "issue_form",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "form_id"
+        ],
+        "secondTableName": "damage",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": -867.1382537212002,
+            "y": -573.3146935801506
+          },
+          {
+            "x": -867.1382537212002,
+            "y": -1233.9742444916262
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "damage_id"
+        ],
+        "firstTableName": "damage",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "damage_id"
+        ],
+        "secondTableName": "fine",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "registration_number"
+        ],
+        "firstTableName": "publication",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "publication_registration_number"
+        ],
+        "secondTableName": "author_publication",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 1717.72812286377,
+            "y": -897.6884705455083
+          },
+          {
+            "x": 1717.72812286377,
+            "y": -173.44328938425838
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id_author"
+        ],
+        "firstTableName": "author",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "author_id"
+        ],
+        "secondTableName": "author_publication",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "request_number"
+        ],
+        "firstTableName": "reader_request",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "request_id"
+        ],
+        "secondTableName": "reader_request_position",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "registration_number"
+        ],
+        "firstTableName": "publication",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "publication_registration_number"
+        ],
+        "secondTableName": "reader_request_position",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "firstEndpointSide": "right",
+        "checkPoints": [
+          {
+            "x": 1750.0418680899652,
+            "y": -897.6884705455083
+          },
+          {
+            "x": 1750.0418680899652,
+            "y": 310.6833382877661
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "registration_number"
+        ],
+        "firstTableName": "publication",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "publication_registration_number"
+        ],
+        "secondTableName": "catalog_record",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "receipt_act_number",
+          "position_number"
+        ],
+        "firstTableName": "copy",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "act_number",
+          "position_number"
+        ],
+        "secondTableName": "receipt_act_position",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "supplier_code"
+        ],
+        "firstTableName": "supplier",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "supplier_code"
+        ],
+        "secondTableName": "purchase_request",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "request_number"
+        ],
+        "firstTableName": "purchase_request",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "request_number"
+        ],
+        "secondTableName": "purchase_request_position",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "registration_number"
+        ],
+        "firstTableName": "publication",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "publication_registration_number"
+        ],
+        "secondTableName": "purchase_request_position",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 1264.4635764902039,
+            "y": -674.951311485082
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "request_number"
+        ],
+        "firstTableName": "purchase_request",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "request_number"
+        ],
+        "secondTableName": "receipt_act",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "act_number"
+        ],
+        "firstTableName": "receipt_act",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "act_number"
+        ],
+        "secondTableName": "receipt_act_position",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "registration_number"
+        ],
+        "firstTableName": "publication",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "publication_registration_number"
+        ],
+        "secondTableName": "receipt_act_position",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 1264.4635764902039,
+            "y": -522.3840567112302
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "reader_status",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "status_id"
+        ],
+        "secondTableName": "reader",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "reader_category",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "category_id"
+        ],
+        "secondTableName": "reader",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "publication_genre",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "genre_id"
+        ],
+        "secondTableName": "publication",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 1703.8539016772359,
+            "y": -287.86171299065705
+          },
+          {
+            "x": 1703.8539016772359,
+            "y": -737.6884705455083
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "publication_type",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "type_id"
+        ],
+        "secondTableName": "publication",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "reader_request_status",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "status_id"
+        ],
+        "secondTableName": "reader_request",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "reader_request_status",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "status_id"
+        ],
+        "secondTableName": "reader_request_position",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "copy_condition",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "condition_id"
+        ],
+        "secondTableName": "copy",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_library"
+        ],
+        "firstTableName": "library",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "library_id"
+        ],
+        "secondTableName": "catalog_record",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 404.0981248174013,
+            "y": -6.739834303803036
+          },
+          {
+            "x": 404.0981248174013,
+            "y": -929.6554706792898
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "purchase_request_status",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "status_id"
+        ],
+        "secondTableName": "purchase_request",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "inventory_number"
+        ],
+        "firstTableName": "copy",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "copy_inventory_number"
+        ],
+        "secondTableName": "issue_form",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "issue_form_status",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "status_id"
+        ],
+        "secondTableName": "issue_form",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_librarian"
+        ],
+        "firstTableName": "librarian",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "librarian_id"
+        ],
+        "secondTableName": "issue_form",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_librarian"
+        ],
+        "firstTableName": "librarian",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "librarian_id"
+        ],
+        "secondTableName": "return_form",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": -404.26490210373385,
+            "y": -337.6710744406296
+          },
+          {
+            "x": -404.26490210373385,
+            "y": -745.5377075571188
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "inventory_number"
+        ],
+        "firstTableName": "copy",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "copy_inventory_number"
+        ],
+        "secondTableName": "damage",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": [
+          {
+            "x": 143.16541511078242,
+            "y": -682.3840567112302
+          },
+          {
+            "x": 143.16541511078242,
+            "y": -1201.9742444916262
+          }
+        ]
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "damage_type",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "damage_type_id"
+        ],
+        "secondTableName": "damage",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "payment_status",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "payment_status_id"
+        ],
+        "secondTableName": "fine",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "firstEndpointSide": "left",
+        "secondEndpointSide": "left",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "damage_type",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "damage_type_id"
+        ],
+        "secondTableName": "fine_tariff",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "firstEndpointSide": "left",
+        "secondEndpointSide": "left",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "reader_category",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "category_id"
+        ],
+        "secondTableName": "issue_tariff",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      }
+    ],
+    "elementPositions": [],
+    "groupCollapseStates": [],
+    "linkPaths": []
+  },
+  "views": {}
+}

@@ -1,0 +1,369 @@
+// ===== Reference tables (former enums) =====
+
+Table reader_status {
+  id int [pk, increment]
+  name varchar(30) [not null, unique]
+}
+
+Table reader_category {
+  id int [pk, increment]
+  name varchar(50) [not null, unique]
+}
+
+Table reader_request_status {
+  id int [pk, increment]
+  name varchar(50) [not null, unique]
+}
+
+Table copy_condition {
+  id int [pk, increment]
+  name varchar(30) [not null, unique]
+}
+
+Table issue_form_status {
+  id int [pk, increment]
+  name varchar(30) [not null, unique]
+}
+
+Table publication_genre {
+  id int [pk, increment]
+  name varchar(100) [not null, unique]
+}
+
+Table purchase_request_status {
+  id int [pk, increment]
+  name varchar(30) [not null, unique]
+}
+
+Table payment_status {
+  id int [pk, increment]
+  name varchar(30) [not null, unique]
+}
+
+Table publication_type {
+  id int [pk, increment]
+  name varchar(50) [not null, unique]
+}
+
+Table damage_type {
+  id int [pk, increment]
+  name varchar(50) [not null, unique]
+}
+
+// ===== Stock, libraries, catalogs =====
+
+Table library {
+  id_library int [pk, increment]
+  name varchar(200) [not null]
+  address varchar(255) [not null]
+  phone_number varchar(20)
+  email varchar(254)
+
+  indexes {
+    name [type: btree]
+  }
+}
+
+Table reader {
+  ticket_number int [pk]
+  passport_data varchar(100) [not null, unique]
+  surname varchar(100) [not null]
+  first_name varchar(100) [not null]
+  patronymic varchar(100)
+  birth_date date [not null]
+  contact_phone varchar(20) [not null]
+  address varchar(255) [not null]
+  registration_date date [not null]
+  membership_expiry_date date [not null]
+  status_id int [not null, ref: > reader_status.id]
+  category_id int [not null, ref: > reader_category.id]
+
+  indexes {
+    (surname, first_name) [name: 'idx_reader_fio', note: 'Быстрый поиск читателя по ФИО']
+    contact_phone [name: 'idx_reader_phone', note: 'Поиск по номеру телефона для уведомлений']
+    (status_id, membership_expiry_date) [name: 'idx_reader_status_expiry', note: 'Для фоновых задач: поиск читателей с истекающим сроком']
+  }
+}
+
+Table student {
+  ticket_number int [pk, ref: - reader.ticket_number]
+  university varchar(200) [not null]
+  faculty varchar(200) [not null]
+  group_name varchar(50) [not null]
+  record_book_number varchar(50) [not null, unique]
+}
+
+Table school_student {
+  ticket_number int [pk, ref: - reader.ticket_number]
+  school varchar(200) [not null]
+  class_name varchar(30) [not null]
+}
+
+Table pensioner {
+  ticket_number int [pk, ref: - reader.ticket_number]
+  pension_certificate_number varchar(50) [not null, unique]
+}
+
+Table publication {
+  registration_number varchar(50) [pk, not null]
+  title varchar(255) [not null]
+  publication_year int [not null]
+  publication_city varchar(100)
+  publisher varchar(150) [not null]
+  genre_id int [not null, ref: > publication_genre.id]
+  type_id int [not null, ref: > publication_type.id]
+  edition varchar(100)
+  language varchar(50)
+  page_count int
+  category varchar(100)
+  subject varchar(150)
+  annotation text
+  keywords text
+
+  indexes {
+    title [name: 'idx_publication_title', note: 'B-tree для префиксного поиска (LIKE "Война%") и сортировки']
+    (publisher, publication_year) [name: 'idx_publication_publisher_year', note: 'Равенство по издательству, диапазон по году']
+  }
+}
+
+Table author {
+  id_author int [pk, increment]
+  full_name varchar(200) [not null]
+
+  indexes {
+    full_name [name: 'idx_author_full_name', note: 'B-tree для точного поиска и сортировки']
+  }
+}
+
+Table author_publication {
+  publication_registration_number varchar(50) [pk, ref: > publication.registration_number, delete: 'cascade']
+  author_id int [pk, ref: > author.id_author, delete: 'restrict']
+
+  indexes {
+    author_id [name: 'idx_author_publication_author', note: 'Найти все книги конкретного автора']
+  }
+}
+
+Table reader_request {
+  request_number int [pk, increment]
+  ticket_number int [not null, ref: > reader.ticket_number]
+  creation_date date [not null]
+  preferred_library_id int [not null, ref: > library.id_library]
+  status_id int [not null, ref: > reader_request_status.id]
+  expiry_date date [not null]
+  execution_date date
+
+  indexes {
+    ticket_number [name: 'idx_request_reader', note: 'История запросов конкретного читателя']
+    (preferred_library_id, status_id, creation_date) [name: 'idx_request_library_status_date', note: 'Объединенный индекс: равенство по библиотеке и статусу, диапазон по дате.']
+  }
+}
+
+Table reader_request_position {
+  request_id int [not null, ref: > reader_request.request_number]
+  publication_registration_number varchar(50) [not null, ref: > publication.registration_number]
+  status_id int [not null, ref: > reader_request_status.id]
+
+  indexes {
+    (request_id, publication_registration_number) [pk, name: 'pk_reader_request_position']
+    (publication_registration_number, status_id) [name: 'idx_request_position_publication_status', note: 'Аналитика спроса: подсчет активных запросов на конкретную книгу с фильтрацией по статусу']
+  }
+}
+
+Table copy {
+  inventory_number varchar(50) [pk, not null]
+  catalog_record_id int [not null, ref: > catalog_record.id_record]
+  receipt_act_number varchar(50)
+  position_number int
+  condition_id int [not null, ref: > copy_condition.id]
+  receipt_date date [not null]
+  writeoff_date date
+
+  indexes {
+    (receipt_act_number, position_number) [type: btree, name: 'idx_copy_receipt_position', note: 'Поиск экземпляров, поступивших по конкретному акту/позиции']
+    (catalog_record_id, condition_id) [name: 'idx_copy_catalog_condition', note: 'Быстрый поиск свободных экземпляров конкретной книги']
+  }
+}
+
+Ref: copy.(receipt_act_number, position_number) > receipt_act_position.(act_number, position_number)
+
+Table catalog_record {
+  id_record int [pk, increment]
+  library_id int [not null, ref: > library.id_library, delete: 'restrict']
+  publication_registration_number varchar(50) [not null, ref: > publication.registration_number, delete: 'restrict']
+  indexes {
+    (library_id, publication_registration_number) [unique]
+    publication_registration_number [name: 'idx_catalog_record_publication', note: 'Поиск библиотек, где есть данное издание']
+  }
+}
+
+Table librarian {
+  id_librarian int [pk, increment]
+  passport_data varchar(100) [unique, not null]
+  full_name varchar(200) [not null]
+  position varchar(100) [not null]
+  contact_phone varchar(20) [not null]
+  hire_date date [not null]
+  dismissal_date date
+  library_id int [not null, ref: > library.id_library, delete: 'restrict']
+
+  // indexes {
+  //   library_id [name: 'idx_librarian_library', note: 'Список библиотекарей конкретной библиотеки']
+  // }
+}
+
+// ===== Suppliers and purchases =====
+
+Table supplier {
+  supplier_code varchar(50) [pk]
+  name varchar(200) [not null]
+  inn varchar(12) [unique]
+  address varchar(255) [not null]
+  phone varchar(20) [not null]
+  email varchar(254) [not null]
+
+  indexes {
+    name [type: btree]
+  }
+}
+
+Table purchase_request {
+  request_number varchar(50) [pk]
+  library_id int [not null, ref: > library.id_library]
+  supplier_code varchar(50) [not null, ref: > supplier.supplier_code]
+  creation_date date [not null]
+  send_date date
+  execution_date date
+  status_id int [not null, ref: > purchase_request_status.id]
+
+  indexes {
+    (library_id, status_id) [type: btree]
+    supplier_code [type: btree]
+    creation_date [type: btree]
+  }
+}
+
+Table purchase_request_position {
+  request_number varchar(50) [not null, ref: > purchase_request.request_number]
+  publication_registration_number varchar(50) [not null, ref: > publication.registration_number]
+  required_quantity int [not null, note: 'Больше 0']
+
+  indexes {
+    (request_number, publication_registration_number) [pk]
+    publication_registration_number [type: btree]
+  }
+}
+
+Table receipt_act {
+  act_number varchar(50) [pk]
+  receipt_date date [not null]
+  request_number varchar(50) [not null, ref: > purchase_request.request_number]
+
+  indexes {
+    request_number [type: btree]
+    receipt_date [type: btree]
+  }
+}
+
+Table receipt_act_position {
+  act_number varchar(50) [not null, ref: > receipt_act.act_number]
+  position_number int [not null]
+  publication_registration_number varchar(50) [not null, ref: > publication.registration_number]
+  actual_quantity int [not null, note: 'Больше 0']
+
+  indexes {
+    (act_number, position_number) [pk]
+    publication_registration_number [type: btree]
+  }
+}
+
+Table writeoff_act {
+  act_number varchar(50) [pk]
+  writeoff_date date [not null]
+  writeoff_reason varchar(255) [not null]
+
+  indexes {
+    writeoff_date [type: btree]
+  }
+}
+
+Table writeoff_act_position {
+  inventory_number varchar(50) [pk, ref: - copy.inventory_number]
+  act_number varchar(50) [not null, ref: > writeoff_act.act_number]
+
+  indexes {
+    act_number [type: btree]
+  }
+}
+// Здесь связь между экземпляром и позицией акта списания имеет мощность 1 к 0..1: экземпляр может быть ещё не списан либо списан один раз.
+
+// ===== Issue, return and fines =====
+
+Table issue_form {
+  form_id int [pk]
+  copy_inventory_number varchar(50) [not null, ref: > copy.inventory_number, delete: 'restrict']
+  ticket_number int [not null, ref: > reader.ticket_number, delete: 'restrict']
+  issue_library_id int [not null, ref: > library.id_library, delete: 'restrict']
+  issue_date date [not null]
+  planned_return_date date [not null]
+  status_id int [not null, ref: > issue_form_status.id]
+  librarian_id int [not null, ref: > librarian.id_librarian, delete: 'restrict']
+
+  indexes {
+    ticket_number [name: 'idx_issue_form_reader', note: 'История выдач читателя']
+    copy_inventory_number [name: 'idx_issue_form_copy', note: 'Поиск формуляра по экземпляру книги']
+    (status_id, planned_return_date) [name: 'idx_issue_form_status_return_date', note: 'Поиск активных и просроченных выдач по дате возврата']
+   // issue_library_id [name: 'idx_issue_form_library', note: 'Выдачи конкретной библиотеки']
+  }
+}
+
+Table return_form {
+  issue_form_id int [pk, ref: ?- issue_form.form_id, delete: 'cascade']
+  actual_return_date date
+  return_library_id int [not null, ref: > library.id_library, delete: 'restrict']
+  damage_mark boolean [not null]
+  librarian_id int [not null, ref: > librarian.id_librarian, delete: 'restrict']
+
+  // indexes {
+  //   return_library_id [name: 'idx_return_form_library', note: 'Возвраты в конкретной библиотеке']
+  // }
+}
+
+Table damage {
+  damage_id int [pk]
+  form_id int [ref: >? issue_form.form_id, delete: 'set null']
+  copy_inventory_number varchar(50) [not null, ref: >? copy.inventory_number, delete: 'restrict']
+  damage_type_id int [not null, ref: > damage_type.id]
+  damage_description text
+
+  indexes {
+    copy_inventory_number [name: 'idx_damage_copy', note: 'История повреждений экземпляра']
+    form_id [name: 'idx_damage_form', note: 'Поиск повреждения по формуляру выдачи']
+   // damage_type_id [name: 'idx_damage_type', note: 'Статистика по видам повреждений']
+  }
+}
+
+Table fine {
+  fine_id int [pk]
+  ticket_number int [not null, ref: >? reader.ticket_number, delete: 'restrict']
+  damage_id int [ref: >? damage.damage_id, delete: 'set null']
+  issue_date date [not null]
+  reason varchar(255) [not null]
+  amount decimal(6,2) [not null]
+  payment_status_id int [not null, ref: > payment_status.id]
+
+  indexes {
+    ticket_number [name: 'idx_fine_reader', note: 'Штрафы конкретного читателя']
+    payment_status_id [name: 'idx_fine_payment_status', note: 'Поиск неоплаченных штрафов']
+  }
+}
+
+Table fine_tariff [note: 'Применяется программно по виду повреждения'] {
+  damage_type_id int [pk, ref: > damage_type.id, delete: 'restrict']
+  amount decimal(6,2) [not null]
+}
+
+Table issue_tariff [note: 'Применяется программно по категории читателя'] {
+  category_id int [pk, ref: > reader_category.id, delete: 'restrict']
+  duration_days int [not null]
+}
