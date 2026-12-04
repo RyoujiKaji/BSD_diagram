@@ -168,6 +168,66 @@
         "schemaName": "public",
         "x": -273.2839840492089,
         "y": 1876
+      },
+      {
+        "name": "статус_читателя",
+        "schemaName": "public",
+        "x": -579.9690426429589,
+        "y": 2022
+      },
+      {
+        "name": "категория_читателя",
+        "schemaName": "public",
+        "x": -243.6060543617089,
+        "y": 2022
+      },
+      {
+        "name": "статус_запроса_читателя",
+        "schemaName": "public",
+        "x": 99.2569339195411,
+        "y": 2022
+      },
+      {
+        "name": "состояние_экземпляра",
+        "schemaName": "public",
+        "x": 442.5591800132911,
+        "y": 2022
+      },
+      {
+        "name": "статус_формуляра",
+        "schemaName": "public",
+        "x": -579.9690426429589,
+        "y": 2168
+      },
+      {
+        "name": "жанр_издания",
+        "schemaName": "public",
+        "x": -243.6060543617089,
+        "y": 2168
+      },
+      {
+        "name": "состояние_заявки_на_закупку",
+        "schemaName": "public",
+        "x": 99.2569339195411,
+        "y": 2168
+      },
+      {
+        "name": "статус_оплаты",
+        "schemaName": "public",
+        "x": 442.5591800132911,
+        "y": 2168
+      },
+      {
+        "name": "вид_издания",
+        "schemaName": "public",
+        "x": -579.9690426429589,
+        "y": 2314
+      },
+      {
+        "name": "вид_повреждения",
+        "schemaName": "public",
+        "x": -243.6060543617089,
+        "y": 2314
       }
     ],
     "tableGroupCollapseStates": [],
@@ -1807,6 +1867,201 @@
           "id_издания"
         ],
         "secondTableName": "позиция_заявки_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "статус_читателя",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "статус_доступа"
+        ],
+        "secondTableName": "читатель",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "категория_читателя",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "категория"
+        ],
+        "secondTableName": "читатель",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "статус_запроса_читателя",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "статус"
+        ],
+        "secondTableName": "запрос_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "статус_запроса_читателя",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "статус"
+        ],
+        "secondTableName": "позиция_запроса_читателя",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "состояние_экземпляра",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "состояние"
+        ],
+        "secondTableName": "экземпляр",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "жанр_издания",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "жанр"
+        ],
+        "secondTableName": "издание",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "вид_издания",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "вид"
+        ],
+        "secondTableName": "издание",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "статус_формуляра",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "статус"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "состояние_заявки_на_закупку",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "состояние"
+        ],
+        "secondTableName": "заявка_на_закупку",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "вид_повреждения",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "вид_повреждения"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "статус_оплаты",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "статус_оплаты"
+        ],
+        "secondTableName": "штраф",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "категория_читателя",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "категория"
+        ],
+        "secondTableName": "тариф_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id"
+        ],
+        "firstTableName": "вид_повреждения",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "вид_повреждения"
+        ],
+        "secondTableName": "тариф_штрафа",
         "secondSchemaName": "public",
         "secondRelation": "*",
         "checkPoints": []
