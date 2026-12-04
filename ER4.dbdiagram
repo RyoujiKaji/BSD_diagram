@@ -565,7 +565,7 @@
         ],
         "firstTableName": "экземпляр",
         "firstSchemaName": "public",
-        "firstRelation": "1",
+        "firstRelation": "0..1",
         "secondFieldNames": [
           "инвентарный_номер"
         ],
@@ -580,7 +580,7 @@
         ],
         "firstTableName": "читатель",
         "firstSchemaName": "public",
-        "firstRelation": "1",
+        "firstRelation": "0..1",
         "secondFieldNames": [
           "номер_читательского_билета"
         ],
@@ -746,7 +746,7 @@
         ],
         "secondTableName": "запись_каталога",
         "secondSchemaName": "public",
-        "secondRelation": "*",
+        "secondRelation": "0..*",
         "checkPoints": []
       },
       {
@@ -1025,7 +1025,7 @@
         ],
         "firstTableName": "формуляр_выдачи",
         "firstSchemaName": "public",
-        "firstRelation": "1",
+        "firstRelation": "0..1",
         "secondFieldNames": [
           "id_формуляра"
         ],
@@ -1040,11 +1040,671 @@
         ],
         "firstTableName": "повреждение",
         "firstSchemaName": "public",
-        "firstRelation": "1",
+        "firstRelation": "0..1",
         "secondFieldNames": [
           "id_повреждения"
         ],
         "secondTableName": "штраф",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотеки"
+        ],
+        "firstTableName": "библиотека",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотеки"
+        ],
+        "secondTableName": "запись_каталога",
+        "secondSchemaName": "public",
+        "secondRelation": "0..*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_э"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_эк"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экз"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экзм"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экзме"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экзмеп"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экзмм"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экзммп"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экзе"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экзем"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземп"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземпл"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземпля"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземпляр"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземпляра"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "шбиблиотекарь"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "iбиблиотекарь"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "idбиблиотекарь"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотекарь"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотекар"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотекарz"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотекаря"
+        ],
+        "secondTableName": "формуляр_выдачи",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "шбиблиотекарь"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "швбиблиотекарь"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "iбиблиотекарь"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "idбиблиотекарь"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотекарь"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотекар"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "id_библиотекаря"
+        ],
+        "firstTableName": "библиотекарь",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "id_библиотекаря"
+        ],
+        "secondTableName": "формуляр_возврата",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_э"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_эк"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экз"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экзе"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экзем"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземп"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземпл"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземплр"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземплря"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземпля"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземпляр"
+        ],
+        "secondTableName": "повреждение",
+        "secondSchemaName": "public",
+        "secondRelation": "*",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "инвентарный_номер"
+        ],
+        "firstTableName": "экземпляр",
+        "firstSchemaName": "public",
+        "firstRelation": "0..1",
+        "secondFieldNames": [
+          "инвентарный_номер_экземпляра"
+        ],
+        "secondTableName": "повреждение",
         "secondSchemaName": "public",
         "secondRelation": "*",
         "checkPoints": []
